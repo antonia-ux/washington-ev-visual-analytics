@@ -7,7 +7,7 @@ An end-to-end R pipeline analyzing **304,258** electric vehicle registrations fr
   - **Part 1 (Preprocessing & Audit):** Audits missingness, imputes 200,807 sentinel-zero electric range records via make-year medians, parses WKT GPS coordinates, engineers domain features, and exports `figures/fig0_preprocessing_audit.pdf`.
   - **Part 2 (Exploratory, Temporal & Spatial Visuals):** Generates brand range boxplots and bimodal histograms (`fig1_eda_distributions.pdf`), Pearson correlation heatmap (`fig2_correlation_heatmap.pdf`), 2011–2026 growth curves (`fig3_temporal_adoption.pdf`), and a Washington county `log10` choropleth map (`fig4_spatial_map.pdf`).
   - **Part 3 (Machine Learning & SHAP Explainability):** Trains a stratified `ranger` Random Forest classifier (32,000 train / 8,000 test; **Test ROC-AUC = 0.986**, **Accuracy = 92.8%**, **Macro F1 = 0.928**), exports ROC and confusion matrix plots (`fig5_ml_evaluation.pdf`), and computes exact Permutation SHAP attributions via `kernelshap` (`fig6_shap_importance.pdf`).
-  - **Part 4 (Interactive Dashboard):** Launches a browser-based R Shiny, `bslib`, `plotly`, and `crosstalk` dashboard supporting real-time cross-filtering and linked lasso brushing (`fig7_dashboard_brushing.png`).
+  - **Part 4 (Interactive Dashboard):** Launches a browser-based R Shiny, `bslib`, `plotly`, and `crosstalk` dashboard supporting real-time cross-filtering and linked lasso brushing (`fig7.jpeg`).
 - `figures/` — Exported publication-ready vector PDFs (`fig0`–`fig6`) and dashboard screenshot (`fig7`).
 - `output/` — Summary audit table (`missing_value_audit.csv`) and extracted report metrics (`report_metrics.txt`).
 
