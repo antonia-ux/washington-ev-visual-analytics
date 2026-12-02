@@ -1,0 +1,17 @@
+variable,n_miss,pct_miss
+legislative_district,806,0.2649067567656397
+vehicle_location,41,0.013475405741180183
+county,31,0.010188721414063065
+city,31,0.010188721414063065
+postal_code,31,0.010188721414063065
+electric_utility,31,0.010188721414063065
+x2020_geoid,31,0.010188721414063065
+electric_range,13,0.004272689625252253
+vin_1_10,0,0
+state,0,0
+model_year,0,0
+make,0,0
+model,0,0
+electric_vehicle_type,0,0
+clean_alternative_fuel_vehicle_cafv_eligibility,0,0
+dol_vehicle_id,0,0

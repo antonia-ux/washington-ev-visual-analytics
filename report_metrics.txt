@@ -1,0 +1,15 @@
+=== PART 1: PREPROCESSING & EDA METRICS FOR LATEX REPORT ===
+Raw Row Count: 304,258
+Raw Column Count: 16
+Clean Row Count: 302,341
+Zero-Range Records Imputed: 200,807 (66.0%)
+BEV Fleet Share: 80.6% (PHEV: 19.4%)
+Median Electric Range (BEV): 220 miles
+Median Electric Range (PHEV): 32 miles
+Top County: King (144,507 EVs)
+
+=== PART 3: MACHINE LEARNING & SHAP METRICS FOR LATEX REPORT ===
+Train / Test Sample Size: 32,000 / 8,000
+Test Set ROC-AUC: 0.986
+Test Set Accuracy: 92.8%
+Test Set Macro F1-Score: 0.928
